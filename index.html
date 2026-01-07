@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>VPBank NEO</title>
+  <script>
+    var ios = "https://apps.apple.com/vn/app/vpbank-neo/id1209349510";
+    var android = "https://play.google.com/store/apps/details?id=com.vnpay.vpbankonline&hl=vi&pli=1";
+
+    var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+      window.location.href = android;
+    } else if (/iPad|iPhone|iPod/.test(ua)) {
+      window.location.href = ios;
+    } else {
+      window.location.href = ios;
+    }
+  </script>
+</head>
+<body>
+  <p>Đang chuyển hướng tải ứng dụng...</p>
+</body>
+</html>
